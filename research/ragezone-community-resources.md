@@ -34,7 +34,9 @@ Informações técnicas e recursos identificados no fórum RageZone para desenvo
 - **Angelica User Interfaces Editor** - Editor de interface do usuário
 - **Npcgen Editor by Luka** - Editor de NPCs
 - **sTaskEdit** - Editor de tasks/missões
+- **sTASKedit by RAY35 v2.189.1** - Editor moderno de tasks.data (romanvip.ru)
 - **CPW Setup and Patching** - Sistema de patches
+- **AiPolocy + NpcGen v1.7.4-1.7.6** - Editor de NPCs para versões recentes
 
 #### Análise Técnica
 - **Perfect World v70+ Create Monster Fix** - Correções de spawn de monstros
@@ -52,6 +54,21 @@ Informações técnicas e recursos identificados no fórum RageZone para desenvo
 - **Server version identification** - Identificação de versões
 - **v155/v1.5.5 gs "fix"** - Correções específicas da versão 155
 
+### Comunidade Russa - romanvip.ru
+
+#### Estatísticas da Comunidade (Outubro 2025)
+- **Tópicos**: 611 tópicos ativos
+- **Mensagens**: 3.456 mensagens
+- **Usuários**: 3.932 membros registrados
+- **Seções Ativas**: Сборки серверов (24 tópicos), Программы (88 tópicos), Гайды (127 tópicos)
+
+#### Recursos Ativos Verificados
+- **sTASKedit by RAY35 update 2.189.1** - Editor de tasks.data atualizado
+- **AiPolocy + NpcGen v1.7.4-1.7.6** - Ferramentas para versões recentes
+- **Chat-PW-Inspector** - Sistema de auto-ban por moderação
+- **PW Server 1.7.6** - Discussões ativas sobre versão mais recente
+- **php Iweb** - Sistema web de administração
+
 ### Repositórios GitHub Relacionados
 
 #### Ferramentas de Desenvolvimento
@@ -66,6 +83,8 @@ Informações técnicas e recursos identificados no fórum RageZone para desenvo
 #### Código-fonte e Emuladores
 - **shadowvzs/pwTools** - Conjunto de ferramentas JavaScript para Perfect World
 - **lpcvoid/pw-emulator** - Implementação Pascal de emulador Perfect World
+- **PW Server 1.7.6** - Versão mais recente com G17 e Arena funcional (romanvip.ru)
+- **Multi-servidor PW 1.1.3-1.5.5** - 15 versões em uma VM (romanvip.ru)
 
 ### Estruturas Técnicas Documentadas
 
@@ -133,6 +152,8 @@ game__ChatMsg(type, roleid, channel, utf8_msg, shift_pos)
 - **VMware/VirtualBox** - Virtualização para desenvolvimento
 - **WSL Integration** - Windows Subsystem for Linux
 - **Linux Automation Scripts** - Scripts de setup automatizado
+- **Chat-PW-Inspector** - Sistema de auto-ban e moderação de chat (romanvip.ru)
+- **php Iweb** - Sistema web para administração PW (romanvip.ru)
 
 #### Modificação de Jogo
 - **Weapon Refine Color Editor** - Modificação de cores de refinamento
@@ -141,6 +162,12 @@ game__ChatMsg(type, roleid, channel, utf8_msg, shift_pos)
 - **Monster/NPC Generators** - Geradores automáticos
 
 ### Versões Documentadas
+
+#### Versões Ativas na Comunidade Russa (romanvip.ru)
+- **PW Server 1.7.6** - Versão mais recente com G17 e Arena funcional
+- **PW Server 1.7.4** - G17 and functional Arena
+- **PW Server 1.5.5** - Versão estável popular (lua builds)
+- **Multi-servidor 1.1.3-1.5.5** - 15 versões em um VirtualBox/VMware
 
 #### Versões Estáveis
 - **Perfect World 1.3.8 (World 2, v78)** - Versão clássica estável

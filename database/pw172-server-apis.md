@@ -1,8 +1,11 @@
-# Estruturas de Servidor PW172v11x64
+# Estruturas de Servidor Perfect World
 
-Documentação das APIs e estruturas extraídas do código-fonte completo do servidor Perfect World v1.7.2 do repositório **hrace009/PW172v11x64**.
+Documentação das APIs e estruturas de servidores Perfect World baseada em código-fonte real:
 
-*Fonte: https://github.com/hrace009/PW172v11x64*
+**Fontes Verificadas:**
+- **PW172v11x64** (v1.7.2) - https://github.com/hrace009/PW172v11x64
+- **PW Server 1.7.6** - Comunidade ativa romanvip.ru (versão mais recente)
+- **Multi-servidor 1.1.3-1.5.5** - Ambiente 15-em-1 (romanvip.ru)
 
 ## Arquitetura do Servidor
 
@@ -402,6 +405,42 @@ function string.tohex(str)
     end))
 end
 ```
+
+## Ferramentas Modernas de Desenvolvimento
+
+### Editores de Tasks Atualizados (2025)
+- **sTASKedit by RAY35 v2.189.1**
+  - Editor moderno de tasks.data
+  - Versão mais recente da comunidade romanvip.ru
+  - Suporte a múltiplas versões PW
+  - Interface atualizada e melhorada
+
+### Sistemas de Moderação Automática
+- **Chat-PW-Inspector**
+  - Sistema de auto-ban por chat
+  - Filtragem automática de linguagem imprópria
+  - Configurável por servidor
+  - Integração com logs do servidor
+
+### Editores de NPCs para Versões Recentes
+- **AiPolocy + NpcGen v1.7.4-1.7.6**
+  - Suporte às versões mais recentes do PW
+  - Compatibilidade com PW Server 1.7.6
+  - Interface modernizada
+  - Funcionalidades expandidas
+
+### Versões de Servidor Ativas (romanvip.ru)
+- **PW Server 1.7.6** - Versão mais recente com:
+  - G17 funcional
+  - Arena operacional
+  - Correções de bugs
+  - Comunidade ativa de desenvolvimento
+
+- **Multi-servidor 1.1.3-1.5.5**
+  - 15 versões em uma única VM
+  - VirtualBox/VMware ready
+  - Ambiente de teste completo
+  - Compatibilidade entre versões
 
 ---
 
