@@ -1,60 +1,64 @@
-# 🔧 Ferramentas & Utilitários
+# Ferramentas e Utilitários Perfect World
 
-Coleção de ferramentas desenvolvidas pela comunidade para Perfect World.
+Coleção de ferramentas de desenvolvimento e análise para Perfect World baseadas em código-fonte real e projetos da comunidade.
 
-## 📂 Categorias
+## Status do Projeto
 
-### `/editors/`
-- Editores de arquivos do jogo
-- Interface gráfica para modificações
-- Ferramentas visuais
+Este diretório será populado com ferramentas reais extraídas de:
+- Projetos de código aberto existentes
+- Ferramentas desenvolvidas pela comunidade
+- Utilitários de análise verificados
+- Scripts de automação funcionais
 
-### `/analyzers/`
-- Analisadores de protocolos
-- Ferramentas de debugging
-- Monitores de rede
+## Fontes de Ferramentas
 
-### `/converters/`
-- Conversores de formato
-- Importadores/exportadores
-- Ferramentas de migração
+### Repositórios Analisados
+- shadowvzs/pwTools - Ferramentas JavaScript para Perfect World
+- lpcvoid/pw-emulator - Utilitários Pascal para emulação
+- Projetos da comunidade no GitHub
+- Ferramentas compartilhadas em fóruns técnicos
 
-### `/calculators/`
-- Calculadoras de stats
-- Simuladores de dano
-- Otimizadores
+### Categorias Planejadas
 
-### `/automation/`
+#### `/analyzers/`
+- Analisadores de pacotes de rede
+- Ferramentas de dump de memória
+- Utilitários de análise de protocolo
+- Decodificadores de estruturas binárias
+
+#### `/parsers/`
+- Parsers de arquivos .data/.pck
+- Conversores de formato de assets
+- Utilitários de banco de dados
+- Processadores de configuração
+
+#### `/generators/`
+- Geradores de código
 - Scripts de automação
-- Bots e helpers
-- Ferramentas de farm
+- Utilitários de documentação
+- Ferramentas de teste
 
-## 🛠️ Desenvolvimento
+## Estrutura de Desenvolvimento
 
-### Padrões
-- Use Python, JavaScript ou C++ preferencialmente
-- Inclua documentação e exemplos
-- Testes unitários quando possível
-- Interface de linha de comando ou GUI
-
-### Template de Tool
+### Padrões de Organização
 ```
-tool-name/
-├── README.md           # Documentação
-├── src/               # Código fonte
-├── tests/             # Testes
-├── docs/              # Documentação técnica
-└── examples/          # Exemplos de uso
+ferramenta-nome/
+├── src/                    # Código fonte
+├── docs/                   # Documentação
+├── examples/               # Exemplos de uso
+├── tests/                  # Testes
+└── README.md              # Documentação da ferramenta
 ```
 
-## 📋 Lista de Tools
+### Ferramentas Identificadas
 
-| Tool | Descrição | Status | Linguagem |
-|------|-----------|--------|-----------|
-| Protocol Analyzer | Análise de pacotes de rede | ⚡ Ativo | Python |
-| Database Editor | Editor visual do BD | 🔄 Dev | JavaScript |
-| Map Viewer | Visualizador de mapas | 💡 Planejado | C++ |
+Baseado na análise do repositório shadowvzs/pwTools:
+- **Packet Analysis** - Analisadores de pacotes em JavaScript
+- **Role Management** - Ferramentas de manipulação de personagens
+- **Guild Tools** - Utilitários para gestão de guilds
+- **Database Utilities** - Scripts para manipulação de dados
+- **Protocol Handlers** - Handlers de protocolo para comunicação
 
 ---
 
-*Contribute com suas ferramentas!*
+*Ferramentas baseadas em código-fonte real e projetos verificados da comunidade*

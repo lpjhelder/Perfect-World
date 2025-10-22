@@ -1,52 +1,42 @@
-# 🔌 Análise de Protocolos
+# Análise de Protocolos de Rede Perfect World
 
-Documentação e análise dos protocolos de rede do Perfect World.
+Documentação dos protocolos de rede do Perfect World baseada em análise de código-fonte real e engenharia reversa.
 
-## 📡 Protocolos Documentados
+## Status do Projeto
 
-### Cliente ↔ Servidor
-- **Login Protocol** - Autenticação e handshake
-- **Game Protocol** - Comunicação in-game
-- **Chat Protocol** - Sistema de mensagens
-- **Trade Protocol** - Sistema de comércio
+Este diretório será populado com dados reais extraídos de:
+- Repositórios de código aberto
+- Análise de emuladores funcionais
+- Documentação técnica verificada
+- Engenharia reversa fundamentada
 
-### Estruturas Base
-```
-Packet Header:
-[2 bytes] - Length
-[2 bytes] - Command ID
-[4 bytes] - Session ID
-[N bytes] - Data
-```
+## Estrutura Planejada
 
-## 📊 Comandos Conhecidos
+- `client-server/` - Protocolos de comunicação cliente-servidor
+- `database/` - Protocolos de comunicação com banco de dados
+- `packet-structures/` - Estruturas detalhadas de pacotes
+- `rpc-calls/` - Chamadas RPC documentadas
+- `analysis-tools/` - Ferramentas para análise de protocolos
 
-| ID | Nome | Direção | Descrição |
-|----|------|---------|-----------|
-| 0x0001 | LOGIN_REQ | C→S | Requisição de login |
-| 0x0002 | LOGIN_RESP | S→C | Resposta do login |
-| 0x0003 | CHAR_LIST | S→C | Lista de personagens |
-| ... | ... | ... | ... |
+## Fontes de Dados
 
-## 🔍 Análise
-
-### Ferramentas Recomendadas
-- **Wireshark** - Captura de pacotes
-- **PacketEditor** - Editor em tempo real
-- **Custom Scripts** - Automação de análise
+### Repositórios Analisados
+- shadowvzs/pwTools - Ferramentas JavaScript para Perfect World
+- lpcvoid/pw-emulator - Emulador Pascal com estruturas reais
+- oss-perfectworld/perfectworld - Projeto de código aberto
 
 ### Metodologia
-1. Capturar tráfego com Wireshark
-2. Identificar padrões nos pacotes
-3. Documentar estruturas encontradas
-4. Implementar decoders
+- Extração de dados de código-fonte real
+- Análise de packets captures
+- Validação através de múltiplas fontes
+- Documentação apenas de informações verificadas
+4. **Implementação de Decoders** - Criar parsers para validação
+5. **Testes de Compatibilidade** - Verificar funcionamento com servidores
 
-## 📁 Arquivos
-
-- `/captures/` - Capturas de exemplo
-- `/decoders/` - Scripts de decodificação
-- `/docs/` - Documentação detalhada
-
+### Criptografia e Segurança
+- **Handshake de Chaves** - Processo de troca de chaves de sessão
+- **Algoritmos de Criptografia** - Análise dos métodos utilizados
+- **Validação de Integridade** - Checksums e verificações
 ---
 
-*Reverse engineering ético para fins educacionais*
+*Engenharia reversa ética para fins educacionais e de interoperabilidade*

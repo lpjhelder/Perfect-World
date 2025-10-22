@@ -1,80 +1,39 @@
-# 💻 Exemplos de Código
+# Exemplos e Implementações de Referência
 
-Coleção de exemplos práticos para desenvolvimento com Perfect World.
+Coleção de exemplos práticos baseados em código-fonte real e implementações verificadas.
 
-## 📂 Por Linguagem
+## Estrutura Planejada
 
-### Python
-- **Protocol Client** - Cliente básico de protocolo
-- **Database Tools** - Ferramentas de BD
-- **File Parsers** - Parsers de arquivos
+### `/protocol-examples/`
+Exemplos de implementação de protocolos baseados em shadowvzs/pwTools
+- Estruturas de dados reais em JavaScript
+- Handlers de packet funcionais
+- Exemplos de comunicação cliente-servidor
 
-### JavaScript/Node.js
-- **Web API** - API REST para dados
-- **Real-time Dashboard** - Dashboard em tempo real
-- **Socket Handlers** - Manipulação de sockets
+### `/database-examples/`
+Exemplos de estruturas de banco de dados
+- Schemas extraídos de emuladores funcionais
+- Queries de exemplo baseadas em implementações reais
+- Scripts de migração da comunidade
 
-### C++
-- **Memory Injection** - Injeção de memória
-- **Hook Library** - Biblioteca de hooks
-- **Performance Tools** - Ferramentas de performance
+### `/tools-examples/`
+Exemplos de uso de ferramentas da comunidade
+- Como usar ferramentas do RageZone
+- Scripts de configuração verificados
+- Exemplos de modificação de servidor
 
-### C#
-- **Game Client** - Cliente de jogo
-- **Admin Tools** - Ferramentas administrativas
-- **Bot Framework** - Framework para bots
+## Fontes dos Exemplos
 
-## 🎯 Por Categoria
+### Repositórios Analisados
+- **shadowvzs/pwTools** - Implementações JavaScript reais
+- **lpcvoid/pw-emulator** - Código Pascal funcional
+- **Comunidade RageZone** - Scripts e tutoriais testados
 
-### Network Programming
-```python
-# Exemplo: Conexão básica com servidor
-import socket
-
-def connect_to_server(host, port):
-    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-    sock.connect((host, port))
-    return sock
-```
-
-### Database Operations
-```javascript
-// Exemplo: Query de personagens
-const getCharactersByLevel = async (minLevel) => {
-    return await db.query(
-        'SELECT * FROM characters WHERE level >= ?', 
-        [minLevel]
-    );
-};
-```
-
-### File Parsing
-```cpp
-// Exemplo: Parser de arquivo .data
-struct DataHeader {
-    uint32_t magic;
-    uint32_t version;
-    uint32_t count;
-};
-```
-
-## 📚 Tutoriais
-
-### Iniciante
-- [Setup do Ambiente](./tutorials/setup.md)
-- [Primeiro Protocol Client](./tutorials/first-client.md)
-- [Parsing Basic Files](./tutorials/file-parsing.md)
-
-### Intermediário
-- [Custom Server Implementation](./tutorials/server-impl.md)
-- [Memory Hooking](./tutorials/memory-hooks.md)
-- [Database Integration](./tutorials/database.md)
-
-### Avançado
-- [Protocol Encryption](./tutorials/encryption.md)
-- [Performance Optimization](./tutorials/optimization.md)
-- [Reverse Engineering](./tutorials/reverse-eng.md)
+### Validação
+- Exemplos baseados em código-fonte real
+- Implementações testadas pela comunidade
+- Documentação de uso prático
 
 ---
 
-*Exemplos práticos para acelerar seu desenvolvimento*
+*Exemplos baseados em implementações reais e código-fonte verificado*

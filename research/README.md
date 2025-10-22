@@ -1,70 +1,52 @@
-# 🧪 Research & Reverse Engineering
+# Pesquisa e Análise Técnica
 
-Área dedicada à pesquisa e engenharia reversa do Perfect World.
+Área dedicada à pesquisa técnica baseada em análise de código-fonte real e documentação verificada.
 
-## 🔬 Projetos de Pesquisa
+## Conteúdo Atual
 
-### Ativos
-- **Memory Analysis** - Análise da memória do cliente
-- **File Format Study** - Estudo de formatos proprietários
-- **Encryption Research** - Análise de criptografia
-- **AI Behavior** - Comportamento de NPCs e monstros
+### Recursos da Comunidade
+- **ragezone-community-resources.md** - Compilação de recursos técnicos do fórum RageZone
+- **Tutoriais verificados** - Guias testados pela comunidade
+- **Ferramentas funcionais** - Utilitários desenvolvidos e validados
 
-### Concluídos
-- **Basic Protocol** - Protocolo base documentado
-- **Database Schema** - Estrutura do BD mapeada
+## Estrutura Planejada
 
-## 🛠️ Metodologias
+### `/analysis/`
+- Análise de código-fonte de emuladores funcionais
+- Documentação de estruturas identificadas
+- Comparação entre diferentes implementações
 
-### Reverse Engineering
-1. **Static Analysis** - Análise do executável
-2. **Dynamic Analysis** - Runtime debugging
-3. **Network Analysis** - Monitoramento de tráfego
-4. **Memory Forensics** - Análise de memória
+### `/tools-research/`
+- Avaliação de ferramentas da comunidade
+- Testes de compatibilidade
+- Documentação de uso
 
-### Ferramentas
-- **IDA Pro / Ghidra** - Disassembly
-- **Cheat Engine** - Memory scanning
-- **x64dbg** - Debugging
-- **010 Editor** - Hex editing
+### `/version-analysis/`
+- Comparação entre versões do Perfect World
+- Identificação de mudanças em protocolos
+- Mapeamento de compatibilidade
 
-## 📊 Descobertas
+## Metodologia
 
-### Formatos de Arquivo
-```
-.data files:
-Header: [4 bytes magic] [4 bytes version] [4 bytes count]
-Entries: [struct_size] [data...]
-```
-
-### Algoritmos
-- **Damage Calculation** - Fórmula de dano descoberta
-- **Drop Rates** - Sistema de drop rates
-- **Spawn Logic** - Lógica de spawn de monstros
-
-## 🔐 Segurança
-
-### Encontrados
-- Proteções anti-debug
-- Checksums de integridade
-- Ofuscação de código
-
-### Contornos
-- Métodos de bypass documentados
-- Scripts de automação
-- Patches seguros
-
-## 📁 Estrutura
-
-```
-research/
-├── memory-analysis/
-├── file-formats/
-├── encryption/
-├── algorithms/
-└── security/
-```
+### Abordagem Fundamentada
+1. **Análise de Código Real** - Apenas projetos funcionais
+2. **Validação Comunitária** - Verificação por desenvolvedores experientes
+3. **Documentação Técnica** - Especificações baseadas em evidências
+4. **Testes Práticos** - Validação através de implementação
 
 ---
 
-⚠️ **Apenas para fins educacionais e de pesquisa** ⚠️
+*Pesquisa baseada em análise de código-fonte real e documentação verificada*
+
+## Ferramentas e Configurações
+
+### Ambiente de Análise
+```bash
+# Ferramentas primárias
+- IDA Pro 8.0+ (análise estática avançada)
+- Ghidra 10.4+ (alternativa open source)
+- x64dbg (debugging Windows)
+- Cheat Engine (análise de memória)
+---
+
+*Pesquisa baseada em análise de código-fonte real e documentação verificada*

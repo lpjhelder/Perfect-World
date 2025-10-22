@@ -1,41 +1,29 @@
-# 📚 Documentação Técnica
+# Documentação Técnica Perfect World
 
-Documentação completa sobre Perfect World para desenvolvedores.
+Este diretório será populado com documentação técnica real baseada em:
+- Análise de código-fonte de projetos verificados
+- Documentação extraída de emuladores funcionais
+- Informações técnicas validadas pela comunidade
 
-## 📁 Estrutura
+## Estrutura Planejada
 
-### `/api/`
-- Documentação de APIs REST e integrações
-- Endpoints e schemas
-- Exemplos de uso
+- `protocols/` - Documentação detalhada dos protocolos de rede
+- `database/` - Esquemas e estruturas de banco de dados
+- `file-formats/` - Especificações de formatos de arquivo
+- `api/` - Documentação de APIs quando identificadas
+- `setup/` - Guias de configuração baseados na comunidade
 
-### `/protocols/`
-- Documentação dos protocolos de rede
-- Estrutura de pacotes
-- Comunicação cliente-servidor
+## Fontes de Dados
 
-### `/database/`
-- Schemas do banco de dados
-- Estruturas de tabelas
-- Relacionamentos e índices
-
-### `/file-formats/`
-- Documentação de formatos de arquivo
-- .data, .pck, .gfx, etc.
-- Estruturas binárias
-
-### `/setup/`
-- Guias de configuração
-- Ambiente de desenvolvimento
-- Ferramentas necessárias
-
-## 🚀 Como Contribuir
-
-1. Crie documentação clara e detalhada
-2. Inclua exemplos práticos
-3. Use diagramas quando necessário
-4. Mantenha atualizado
+### Repositórios Analisados
+- shadowvzs/pwTools - Implementações JavaScript funcionais
+- lpcvoid/pw-emulator - Código Pascal com estruturas reais
+- Comunidade RageZone - Tutoriais e guias verificados
 
 ---
 
-*Documentação mantida pela comunidade*
+*Documentação baseada apenas em informações técnicas verificadas*
+
+---
+
+*Mantido pela comunidade de desenvolvedores Perfect World*
