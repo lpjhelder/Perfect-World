@@ -71,20 +71,21 @@ Informações técnicas e recursos identificados no fórum RageZone para desenvo
 
 #### Sistema de Classes (PW172v11x64)
 ```lua
-USER_CLASS_SWORDSMAN = 0    -- Guerreiro
-USER_CLASS_MAGE = 1         -- Mago  
-USER_CLASS_NEC = 2          -- Necromante/Shaman
-USER_CLASS_HAG = 3          -- Druida
-USER_CLASS_ORGE = 4         -- Lobisomem
-USER_CLASS_ASN = 5          -- Assassino
-USER_CLASS_ARCHER = 6       -- Arqueiro
-USER_CLASS_ANGEL = 7        -- Sacerdote
-USER_CLASS_BLADE = 8        -- Lâmina/Warrior
-USER_CLASS_GENIE = 9        -- Gênio/Místico
-USER_CLASS_SHADOW = 10      -- Sombra
-USER_CLASS_FAIRY = 11       -- Fada
-USER_CLASS_SHOOTER = 12     -- Atirador
-USER_CLASS_PALADIN = 13     -- Paladino
+-- Baseado no código-fonte real do hrace009/PW172v11x64
+USER_CLASS_SWORDSMAN = 0    -- Blademaster/Warrior (вар)
+USER_CLASS_MAGE = 1         -- Wizard/Mage (маг)
+USER_CLASS_NEC = 2          -- Venomancer/Necromancer (шаман)
+USER_CLASS_HAG = 3          -- Barbarian/Druid (друид)
+USER_CLASS_ORGE = 4         -- Werebeast/Psychic (оборотень)
+USER_CLASS_ASN = 5          -- Assassin (син)
+USER_CLASS_ARCHER = 6       -- Archer (лучник)
+USER_CLASS_ANGEL = 7        -- Cleric/Priest (жрец)
+USER_CLASS_BLADE = 8        -- Seeker/Blade (страж)
+USER_CLASS_GENIE = 9        -- Mystic (мистик)
+USER_CLASS_SHADOW = 10      -- Shadow/Reaper (призрак)
+USER_CLASS_FAIRY = 11       -- Stormbringer/Fairy (жнец)
+USER_CLASS_SHOOTER = 12     -- Gunslinger/Shooter (стрелок)
+USER_CLASS_PALADIN = 13     -- Paladin (паладин)
 ```
 
 #### APIs de Servidor Identificadas

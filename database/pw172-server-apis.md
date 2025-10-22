@@ -32,23 +32,23 @@ cd /gamed; ./gamed gamesys.conf > /logs/gamed.log &
 
 ## Sistema de Classes
 
-### Definições de Classes
+#### Configurações de Classes
 ```lua
--- Constantes de classes de personagem
-USER_CLASS_SWORDSMAN = 0    -- Guerreiro (Блейдер)
-USER_CLASS_MAGE = 1         -- Mago (Маг)
-USER_CLASS_NEC = 2          -- Shaman (Шаман)
-USER_CLASS_HAG = 3          -- Druida (Друид)
-USER_CLASS_ORGE = 4         -- Оборотень (Оборотень)
-USER_CLASS_ASN = 5          -- Assassino (Син)
-USER_CLASS_ARCHER = 6       -- Arqueiro (Лучник)
-USER_CLASS_ANGEL = 7        -- Sacerdote (Жрец)
-USER_CLASS_BLADE = 8        -- Страж (Страж)
-USER_CLASS_GENIE = 9        -- Мистик (Мистик)
-USER_CLASS_SHADOW = 10      -- Призрак (Призрак)
-USER_CLASS_FAIRY = 11       -- Жнец (Жнец)
-USER_CLASS_SHOOTER = 12     -- Стрелок (Стрелок)
-USER_CLASS_PALADIN = 13     -- Паладин (Паладин)
+-- Constantes de classes de personagem baseadas no código real
+USER_CLASS_SWORDSMAN = 0    -- Blademaster/Warrior (вар)
+USER_CLASS_MAGE = 1         -- Wizard/Mage (маг)
+USER_CLASS_NEC = 2          -- Venomancer/Necromancer (шаман)
+USER_CLASS_HAG = 3          -- Barbarian/Druid (друид)
+USER_CLASS_ORGE = 4         -- Werebeast/Psychic (оборотень)
+USER_CLASS_ASN = 5          -- Assassin (син)
+USER_CLASS_ARCHER = 6       -- Archer (лучник)
+USER_CLASS_ANGEL = 7        -- Cleric/Priest (жрец)
+USER_CLASS_BLADE = 8        -- Seeker/Blade (страж)
+USER_CLASS_GENIE = 9        -- Mystic (мистик)
+USER_CLASS_SHADOW = 10      -- Shadow/Reaper (призрак)
+USER_CLASS_FAIRY = 11       -- Stormbringer/Fairy (жнец)
+USER_CLASS_SHOOTER = 12     -- Gunslinger/Shooter (стрелок)
+USER_CLASS_PALADIN = 13     -- Paladin (паладин)
 USER_CLASS_COUNT = 14       -- Total de classes
 ```
 
